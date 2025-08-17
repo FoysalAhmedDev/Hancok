@@ -1,0 +1,62 @@
+font-family: "Oswald", sans-serif;
+font-family: "Barlow Condensed", sans-serif;
+
+font-family: "Oswald", sans-serif;
+font-weight: 400;
+font-size: 16px;
+color: #dddddd;
+line-height: 24px;
+
+menu ul li a:hover {
+color: #fc3a5a;
+}
+.bannerText a:hover {
+color: #ffffff;
+background: #fd3a5c;
+transition: 0.4s;
+}
+
+height: 4px;
+width: 90px;
+position: absolute;
+bottom: 17px;
+right: -115px;
+content: "";
+background: #fff;
+#FF4655
+
+
+visibility: hidden;
+opacity: 0;
+
+visibility: visible;
+opacity: 1;
+
+
+
+<div class="footerTopFlex">
+          <div class="footerTopLeft">
+            <h3>
+              subscribe us to get latest news in your inbox from hancok
+              community
+            </h3>
+          </div>
+          <div class="footerTopRight">
+            <div class="yourEmail">
+              <form action="#" method="post">
+                <input type="email" placeholder="your Email" class="jjj" />
+                <button type="submit">SUBSCRIBE</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
